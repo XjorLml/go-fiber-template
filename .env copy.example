@@ -1,0 +1,19 @@
+APP_PORT=3000
+APP_ENV=development
+
+DB_HOST=localhost
+DB_PORT=5432
+DB_USER=postgres
+DB_PASSWORD=secret
+DB_NAME=myapp
+DB_SSLMODE=disable
+
+JWT_SECRET=your-super-secret-key
+JWT_EXPIRES_IN=24h
+
+# CORS: comma-separated allowed origins. Use * for dev only.
+CORS_ALLOW_ORIGINS=*
+
+# Rate limiting: 100 requests per 60 seconds per IP
+RATE_MAX_REQUESTS=100
+RATE_WINDOW_SECS=60
