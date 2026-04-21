@@ -1,4 +1,4 @@
-# Go Fiber Template
+# go-fiber-template# Go Fiber Template
 
 Layered architecture template for Go Fiber REST APIs.
 
